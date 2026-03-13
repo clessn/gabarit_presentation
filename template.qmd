@@ -1,0 +1,181 @@
+---
+title: "Titre de la présentation"
+subtitle: "Sous-titre ou description"
+author: "Prénom Nom"
+institute: "Université Laval — CLESSN"
+format:
+  revealjs:
+    theme: [default, wabi.scss]
+    logo: images/ul_logo.png
+    footer: "Titre court de la présentation"
+    slide-number: true
+    progress: true
+    transition: fade
+    transition-speed: slow
+    # Retirer le logo : commenter la ligne logo ci-dessus
+    # Changer la couleur d'accent : modifier $body-color dans wabi.scss
+---
+
+## Question de recherche {.center}
+
+Une question centrale, formulée clairement et de façon concise.
+
+::: {.notes}
+Notes du présentateur ici. Visible uniquement en mode présentation (touche S).
+:::
+
+# Contexte {background-color="#f7f5f0"}
+
+## Mise en contexte
+
+Quelques points clés pour situer le problème.
+
+- Premier élément important
+- Deuxième élément important
+- Troisième élément important
+
+::: {.notes}
+Notes ici.
+:::
+
+## Sous-section de mise en contexte
+
+Un paragraphe d'introduction ou de développement. Le texte respire — il n'est pas nécessaire de remplir toute la diapositive.
+
+### Sous-titre de niveau 3
+
+- Point A
+- Point B
+  - Sous-point
+  - Sous-point
+
+# Cadre théorique {background-color="#f7f5f0"}
+
+## Concept central
+
+> Une citation pertinente qui ancre le cadre théorique. Le texte peut s'étendre sur deux lignes sans problème.
+
+— Auteur, *Titre de l'ouvrage*, année
+
+## Deux colonnes
+
+:::: {.columns}
+
+::: {.column width="50%"}
+### Colonne A
+
+- Argument ou concept
+- Argument ou concept
+- Argument ou concept
+:::
+
+::: {.column width="50%"}
+### Colonne B
+
+- Argument ou concept
+- Argument ou concept
+- Argument ou concept
+:::
+
+::::
+
+# Méthodologie {background-color="#f7f5f0"}
+
+## Données
+
+### Source des données
+
+- Description de la source
+- Taille de l'échantillon : N = ???
+- Période couverte : ????–????
+- Unité d'analyse
+
+## Opérationnalisation {.smaller}
+
+Description de la variable dépendante ou de la mesure principale.
+
+### Variable dépendante
+
+Définition opérationnelle de la variable.
+
+### Variables indépendantes
+
+| Variable | Opérationnalisation | Source |
+|---|---|---|
+| Var. 1 | Description | Source |
+| Var. 2 | Description | Source |
+| Var. 3 | Description | Source |
+
+## Exemple de code {.smaller}
+
+```r
+# Chargement des données
+library(tidyverse)
+
+données <- read_csv("données.csv")
+
+# Modèle de régression
+modèle <- lm(var_dep ~ var_ind_1 + var_ind_2, data = données)
+
+summary(modèle)
+```
+
+# Résultats {background-color="#f7f5f0"}
+
+## Résultat principal
+
+Remplacer cette image par votre figure principale.
+
+![Description de la figure](images/ul_logo.png)
+
+::: {.notes}
+Expliquer ici ce que montre la figure.
+:::
+
+## Résultat secondaire {.smaller}
+
+**Observation importante** — une phrase qui résume le résultat.
+
+![Description de la figure](images/ul_logo.png)
+
+## Résultat tertiaire {.smaller}
+
+**Autre observation** — une phrase qui résume le résultat.
+
+![Description de la figure](images/ul_logo.png)
+
+# Discussion {background-color="#f7f5f0"}
+
+## Interprétation
+
+Quelques points d'interprétation des résultats.
+
+- Ce que les résultats confirment
+- Ce que les résultats infirment
+- Ce qui reste à expliquer
+
+## Limites
+
+- Limite méthodologique 1
+- Limite méthodologique 2
+- Limite de généralisation
+
+# Conclusion {background-color="#f7f5f0"}
+
+## Conclusion
+
+Retour à la question de recherche.
+
+- Résumé de la contribution principale
+- Implications pratiques ou théoriques
+- Pistes de recherche futures
+
+::: {.notes}
+Terminer sur une note forte.
+:::
+
+##  {.center}
+
+**Merci.**
+
+`prénom.nom@ulaval.ca`
